@@ -1,5 +1,6 @@
 {
     "name": "GDST_coding_league_challenge_1_Sheffield_Steely_Seven",
+    "version": "0.0.1",
     "description": "",
     "dependencies": {
         "core": "*",
